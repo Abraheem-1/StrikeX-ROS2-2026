@@ -24,6 +24,7 @@ setup(
             'esp32_communication_node = hss.esp32_communication_node:main',
             'topic_advertiser = hss.topic_advertiser:main',
             'mission_manager = hss.mission_manager:main',
+            'safety_manager = hss.safety_manager:main',
         ],
     },
 )
