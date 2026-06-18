@@ -10,6 +10,8 @@ setup(
         ('share/ament_index/resource_index/packages',
             ['resource/' + package_name]),
         ('share/' + package_name, ['package.xml']),
+        ('share/' + package_name + '/launch',
+            ['launch/strikex.launch.py']),
     ],
     install_requires=['setuptools'],
     zip_safe=True,
@@ -25,6 +27,7 @@ setup(
             'topic_advertiser = hss.topic_advertiser:main',
             'mission_manager = hss.mission_manager:main',
             'safety_manager = hss.safety_manager:main',
+            'camera_sender_node = hss.camera_sender_node:main',
         ],
     },
 )
